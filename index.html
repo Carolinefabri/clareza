@@ -4,6 +4,9 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Para onde vai o seu dinheiro?</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="favicon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -53,8 +56,11 @@
     position: relative;
     z-index: 2;
   }
-  .logo { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; letter-spacing: -0.02em; }
+  .logo { display: flex; align-items: center; gap: 10px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; letter-spacing: -0.02em; }
+  .logo img { width: 30px; height: 30px; border-radius: 8px; }
   .logo span { color: var(--cyan); }
+  .hero-logo { width: 64px; height: 64px; border-radius: 14px; margin-bottom: 14px; }
+  .tagline { font-size: 14px; color: var(--text-soft); letter-spacing: 0.3px; margin-bottom: 24px; }
 
   header.hero {
     padding: 60px 0 30px;
@@ -200,10 +206,12 @@
 
   <div class="container">
     <nav>
-      <div class="logo">clareza<span>.</span></div>
+      <div class="logo"><img src="favicon.svg" alt="Clareza">clareza<span>.</span></div>
     </nav>
 
     <header class="hero">
+      <img src="favicon.svg" alt="Clareza" class="hero-logo">
+      <div class="tagline">clareza sobre o seu dinheiro</div>
       <div class="badge"><span class="dot"></span> Em fase de teste · vagas limitadas</div>
       <h1>Para onde foi o dinheiro que <span class="gradient">deveria ter sobrado</span>?</h1>
       <p class="lead">
